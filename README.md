@@ -2,7 +2,7 @@
 
 **Construyo soluciones con IA que funcionan en el mundo real, no solo en una demo.**
 
-Hace casi 20 años que mi trabajo es que las cosas funcionen: soy jefe técnico de Redes y Servidores en el Poder Judicial de la Provincia de Buenos Aires, a cargo de la infraestructura que usan más de 1200 personas (30+ servidores Windows y Linux, 100 switches, 20 APs WiFi). Desde 2026 también desarrollo herramientas propias con IA y LLMs: de la idea al producto funcionando en días.
+Hace casi 20 años que mi trabajo es que las cosas funcionen: soy jefe técnico de Redes y Servidores, a cargo de la infraestructura que usan más de 1200 personas (30+ servidores Windows y Linux, 100 switches, 20 APs WiFi). Desde 2026 también desarrollo herramientas propias con IA y LLMs: de la idea al producto funcionando en días.
 
 📍 Mar del Plata, Argentina · 🌎 Disponible para proyectos remotos
 
