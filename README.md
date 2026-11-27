@@ -11,7 +11,7 @@ Hace casi 20 años que mi trabajo es que las cosas funcionen: soy jefe técnico 
 ## 🛠️ Proyectos destacados
 
 <p align="center">
-  <a href="https://github.com/matcarfer/biblioteca"><img src="https://raw.githubusercontent.com/matcarfer/biblioteca/main/docs/avatar.png" width="110" alt="Biblioteca de software"></a>
+  <a href="https://github.com/matcarfer/biblioteca"><img src="https://raw.githubusercontent.com/matcarfer/biblioteca/main/docs/icons/biblioteca.png" width="120" alt="Biblioteca de software"></a>
 </p>
 
 <h2 align="center">📚 <a href="https://github.com/matcarfer/biblioteca">Biblioteca de software</a></h2>
