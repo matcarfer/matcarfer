@@ -32,8 +32,8 @@ Hace casi 20 años que mi trabajo es que las cosas funcionen: soy jefe técnico 
 
 ## 🧰 Stack
 
-**IA:** Claude · DeepSeek · OpenCode · ChatGPT · LLMs locales
-**Desarrollo:** Java · Android · Rust · Python · Shell
+**IA:** Claude · DeepSeek · OpenCode · ChatGPT · LLMs locales<br>
+**Desarrollo:** Java · Android · Rust · Python · Shell<br>
 **Infraestructura:** Linux · Windows Server · Active Directory / GPO · Proxmox · Fortinet · DNS/DHCP · redes LAN/WAN/WiFi · CCTV / cámaras IP
 
 ## 🤝 ¿Trabajamos juntos?
