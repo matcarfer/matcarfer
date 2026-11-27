@@ -10,14 +10,24 @@ Hace casi 20 años que mi trabajo es que las cosas funcionen: soy jefe técnico 
 
 ## 🛠️ Proyectos destacados
 
-| Proyecto | Qué resuelve |
-|---|---|
-| [**aic8800-wifi6-linux**](https://github.com/matcarfer/aic8800-wifi6-linux) | Las placas WiFi 6 + Bluetooth USB con chip AIC8800 no andan en Linux (aparecen como pendrive). Un solo comando las deja funcionando. |
-| [**escaneo-dni-demo**](https://github.com/matcarfer/escaneo-dni-demo) | Acreditación de personas en eventos leyendo el QR del DNI argentino. App Android, se ofrece con la marca del cliente. |
-| [**Ratito**](https://github.com/matcarfer/Ratito) | Temporizador visual y rutinas para chicos con autismo y TDAH. Android, gratis. |
-| [**AutoAlToque**](https://github.com/matcarfer/AutoAlToque) | Datos del motor en vivo, alertas y códigos de falla por OBD2 Bluetooth desde el celular. |
-| [**RemoteMate**](https://github.com/matcarfer/RemoteMate) · [**PowerDeck**](https://github.com/matcarfer/PowerDeck) | Control y gestión de Smart TVs con Android TV / Google TV desde el celular. |
-| [**biblioteca**](https://github.com/matcarfer/biblioteca) | Todas mis apps Android y utilidades para Windows en un solo lugar. |
+<p align="center">
+  <a href="https://github.com/matcarfer/biblioteca"><img src="https://raw.githubusercontent.com/matcarfer/biblioteca/main/docs/avatar.png" width="110" alt="Biblioteca de software"></a>
+</p>
+
+<h2 align="center">📚 <a href="https://github.com/matcarfer/biblioteca">Biblioteca de software</a></h2>
+
+<p align="center"><b>Todas mis apps Android y utilidades para Windows y Linux en un solo lugar.</b><br>
+<a href="https://github.com/matcarfer/biblioteca"><img src="https://img.shields.io/badge/Ver_la_biblioteca-2F80ED?style=for-the-badge" alt="Ver la biblioteca"></a></p>
+
+<table>
+<tr><th width="34%">Proyecto</th><th width="66%">Qué resuelve</th></tr>
+<tr><td><img src="https://raw.githubusercontent.com/matcarfer/biblioteca/main/docs/icons/aic8800-wifi6-linux.png" width="32" align="center" alt="">&nbsp; <b><a href="https://github.com/matcarfer/aic8800-wifi6-linux">aic8800-wifi6-linux</a></b></td><td>Las placas WiFi 6 + Bluetooth USB con chip AIC8800 no andan en Linux (aparecen como pendrive). Un solo comando las deja funcionando.</td></tr>
+<tr><td><img src="https://raw.githubusercontent.com/matcarfer/biblioteca/main/docs/icons/actualizar-impresoras-de-red.png" width="32" align="center" alt="">&nbsp; <b><a href="https://github.com/matcarfer/actualizar-impresoras-de-red">Actualizar Impresoras de RED</a></b></td><td>Reinstala desde cero las impresoras de red de una PC Windows: las busca por SNMP en la subred y las instala con el driver que ya tiene. Código abierto.</td></tr>
+<tr><td><img src="https://raw.githubusercontent.com/matcarfer/biblioteca/main/docs/icons/escaneo-dni-demo.png" width="32" align="center" alt="">&nbsp; <b><a href="https://github.com/matcarfer/escaneo-dni-demo">escaneo-dni-demo</a></b></td><td>Acreditación de personas en eventos leyendo el QR del DNI argentino. App Android, se ofrece con la marca del cliente.</td></tr>
+<tr><td><img src="https://raw.githubusercontent.com/matcarfer/biblioteca/main/docs/icons/Ratito.png" width="32" align="center" alt="">&nbsp; <b><a href="https://github.com/matcarfer/Ratito">Ratito</a></b></td><td>Temporizador visual y rutinas para chicos con autismo y TDAH. Android, gratis.</td></tr>
+<tr><td><img src="https://raw.githubusercontent.com/matcarfer/biblioteca/main/docs/icons/AutoAlToque.png" width="32" align="center" alt="">&nbsp; <b><a href="https://github.com/matcarfer/AutoAlToque">AutoAlToque</a></b></td><td>Datos del motor en vivo, alertas y códigos de falla por OBD2 Bluetooth desde el celular.</td></tr>
+<tr><td><img src="https://raw.githubusercontent.com/matcarfer/biblioteca/main/docs/icons/RemoteMate.png" width="32" align="center" alt="">&nbsp; <b><a href="https://github.com/matcarfer/RemoteMate">RemoteMate</a></b><br><img src="https://raw.githubusercontent.com/matcarfer/biblioteca/main/docs/icons/PowerDeck.png" width="32" align="center" alt="">&nbsp; <b><a href="https://github.com/matcarfer/PowerDeck">PowerDeck</a></b></td><td>Control y gestión de Smart TVs con Android TV / Google TV desde el celular.</td></tr>
+</table>
 
 ## 🧰 Stack
 
