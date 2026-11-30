@@ -45,4 +45,23 @@ Disponible para proyectos puntuales y remotos: automatización de procesos con I
 
 ---
 
-<sub>🇬🇧 IT infrastructure lead (20+ years, 1200+ users) building AI-powered tools and applications. Linux, Android, LLMs. Available for remote freelance projects.</sub>
+<details>
+<summary>🇬🇧 <b>English</b></summary>
+
+<br>
+
+**I build AI-powered solutions designed to work in real-world environments, not just in a demo.**
+
+Technical Lead for Networks and Servers, responsible for infrastructure serving more than 1,200 users (30+ Windows and Linux servers, 100 switches, 20 Wi-Fi access points). Since 2026 I have also been building tools based on AI and large language models (LLMs), taking each idea to a working product within days.
+
+**Featured projects**
+- [**aic8800-wifi6-linux**](https://github.com/matcarfer/aic8800-wifi6-linux): one-command installer that gets AIC8800 USB Wi-Fi 6 + Bluetooth adapters working on Linux.
+- [**Actualizar Impresoras de RED**](https://github.com/matcarfer/actualizar-impresoras-de-red): reinstalls a Windows PC's network printers from scratch, discovering them over SNMP.
+- [**escaneo-dni-demo**](https://github.com/matcarfer/escaneo-dni-demo): event check-in by scanning the QR code on Argentine ID cards. White-label Android app.
+- [**Ratito**](https://github.com/matcarfer/Ratito): visual timer and routines for children with autism and ADHD.
+- [**AutoAlToque**](https://github.com/matcarfer/AutoAlToque): live engine data, alerts and fault codes over OBD2 Bluetooth.
+- [**RemoteMate**](https://github.com/matcarfer/RemoteMate) · [**PowerDeck**](https://github.com/matcarfer/PowerDeck): control and power/ADB tools for Android TV / Google TV devices.
+
+**Available for remote freelance projects:** AI process automation, custom apps, LLM integration, Linux/Windows infrastructure and networking.
+
+</details>
