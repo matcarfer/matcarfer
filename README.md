@@ -45,4 +45,4 @@ Disponible para proyectos puntuales y remotos: automatización de procesos con I
 
 ---
 
-<sub>🇬🇧 IT infrastructure lead (19 years, 1200+ users) building AI-powered tools and applications. Linux, Android, LLMs. Available for remote freelance projects.</sub>
+<sub>🇬🇧 IT infrastructure lead (20+ years, 1200+ users) building AI-powered tools and applications. Linux, Android, LLMs. Available for remote freelance projects.</sub>
