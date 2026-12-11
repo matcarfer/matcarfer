@@ -1,10 +1,14 @@
 # Hola, soy Matías Ferrero 👋
 
+### AI Solutions / Forward Deployed Engineer
+
 **Desarrollo soluciones basadas en inteligencia artificial pensadas para operar en entornos reales, no solo en una demostración.**
 
-Me desempeño como jefe técnico de Redes y Servidores, a cargo de la infraestructura que da servicio a más de 1200 usuarios: más de 30 servidores Windows y Linux, 100 switches y 20 puntos de acceso WiFi. Desde 2026 complemento esa trayectoria con el desarrollo de herramientas basadas en IA y modelos de lenguaje (LLM), y llevo cada idea a un producto funcional en pocos días.
+Me desempeño como jefe técnico de Redes y Servidores, a cargo de la infraestructura que da servicio a más de 1200 usuarios: más de 30 servidores Windows y Linux, 100 switches, 20 puntos de acceso WiFi y 400 impresoras. Desde 2026 complemento esa trayectoria con el desarrollo de herramientas basadas en IA y modelos de lenguaje (LLM), y llevo cada idea a un producto funcional en pocos días.
 
-📍 Mar del Plata, Argentina · 🌎 Disponible para proyectos remotos
+Antes de proponer una solución, busco comprender a fondo la necesidad. El contacto diario con usuarios no técnicos me permite traducirla en soluciones a medida, intuitivas y simples, que contemplan desde el inicio la infraestructura, la seguridad y el mantenimiento.
+
+📍 Mar del Plata, Argentina · 🌎 Disponible para proyectos remotos · 🗣️ Español nativo, inglés profesional
 
 ---
 
@@ -30,11 +34,23 @@ Me desempeño como jefe técnico de Redes y Servidores, a cargo de la infraestru
 <tr><td><img src="https://raw.githubusercontent.com/matcarfer/biblioteca/main/docs/icons/PowerDeck.png" width="32" align="center" alt="">&nbsp; <b><a href="https://github.com/matcarfer/PowerDeck">PowerDeck</a></b></td><td>Menú de energía y ADB para Smart TVs con Android TV / Google TV, convertidores, celulares y tablets. Aplicación Android gratuita.</td></tr>
 </table>
 
+## 💼 Experiencia
+
+- **Desarrollador con IA**, proyectos propios · 2026 – actualidad
+- **Jefe técnico de Redes y Servidores** · 2007 – actualidad
+- **Técnico informático independiente** · 2002 – actualidad
+
+## 🎓 Formación
+
+- **Administración avanzada de ESET Antivirus** · 2022
+- **Instalador avanzado y Diagnosticador de Hardware y Software** · UTN, 2005
+- **Cursos CCNA 3 y CCNA 4** (Cisco Networking) · UNMdP, 2004
+
 ## 🧰 Stack
 
 **IA:** Claude · DeepSeek · OpenCode · ChatGPT · LLMs locales<br>
-**Desarrollo:** Java · Android · Rust · Python · Shell<br>
-**Infraestructura:** Linux · Windows Server · Active Directory / GPO · Proxmox · Fortinet · DNS/DHCP · redes LAN/WAN/WiFi · CCTV / cámaras IP
+**Desarrollo:** Java · Android · Rust · Python · Shell · DKMS · GitHub Actions<br>
+**Infraestructura:** Linux · Windows Server · Active Directory / GPO · Proxmox · Fortinet · ESET · DNS/DHCP · redes LAN/WAN/WiFi · CCTV / cámaras IP
 
 ## 🤝 Contacto
 
@@ -50,9 +66,25 @@ Disponible para proyectos puntuales y remotos: automatización de procesos con I
 
 <br>
 
+### AI Solutions / Forward Deployed Engineer
+
 **I build AI-powered solutions designed to work in real-world environments, not just in a demo.**
 
-Technical Lead for Networks and Servers, responsible for infrastructure serving more than 1,200 users (30+ Windows and Linux servers, 100 switches, 20 Wi-Fi access points). Since 2026 I have also been building tools based on AI and large language models (LLMs), taking each idea to a working product within days.
+Technical Lead for Networks and Servers, responsible for infrastructure serving more than 1,200 users (30+ Windows and Linux servers, 100 switches, 20 Wi-Fi access points, 400 printers). Since 2026 I have also been building tools based on AI and large language models (LLMs), taking each idea to a working product within days.
+
+Before proposing a solution, I make sure I fully understand the need. Daily contact with non-technical users helps me turn it into simple, intuitive, tailored solutions that account for infrastructure, security and maintenance from the start.
+
+**Languages:** Spanish (native), English (professional).
+
+**Experience**
+- **AI developer**, own projects · 2026 – present
+- **Technical Lead, Networks and Servers** · 2007 – present
+- **Independent IT technician** · 2002 – present
+
+**Education**
+- **Advanced ESET Antivirus administration** · 2022
+- **Advanced Hardware and Software Installer and Diagnostician** · UTN, 2005
+- **CCNA 3 and CCNA 4 courses** (Cisco Networking) · UNMdP, 2004
 
 **Featured projects**
 - [**aic8800-wifi6-linux**](https://github.com/matcarfer/aic8800-wifi6-linux): one-command installer that gets AIC8800 USB Wi-Fi 6 + Bluetooth adapters working on Linux.
