@@ -34,6 +34,18 @@ Antes de proponer una solución, busco comprender a fondo la necesidad. El conta
 <tr><td><img src="https://raw.githubusercontent.com/matcarfer/biblioteca/main/docs/icons/PowerDeck.png" width="32" align="center" alt="">&nbsp; <b><a href="https://github.com/matcarfer/PowerDeck">PowerDeck</a></b></td><td>Menú de energía y ADB para Smart TVs con Android TV / Google TV, convertidores, celulares y tablets. Aplicación Android gratuita.</td></tr>
 </table>
 
+### Más proyectos
+
+<table>
+<tr><th width="34%">Proyecto</th><th width="66%">Qué resuelve</th></tr>
+<tr><td><img src="https://raw.githubusercontent.com/matcarfer/biblioteca/main/docs/icons/BTDongleLab.png" width="32" align="center" alt="">&nbsp; <b><a href="https://github.com/matcarfer/BTDongleLab-Windows">BTDongleLab</a></b></td><td>Analiza dongles y placas Bluetooth en Windows: qué traen y si prometen de más.</td></tr>
+<tr><td><img src="https://raw.githubusercontent.com/matcarfer/biblioteca/main/docs/icons/CopiaTags.png" width="32" align="center" alt="">&nbsp; <b><a href="https://github.com/matcarfer/CopiaTags">CopiaTags</a></b></td><td>Copia metadatos, portada y letra de una canción a su pista instrumental o vocal. Código abierto.</td></tr>
+<tr><td><img src="https://raw.githubusercontent.com/matcarfer/biblioteca/main/docs/icons/Cuadradito.png" width="32" align="center" alt="">&nbsp; <b><a href="https://github.com/matcarfer/Cuadradito">Cuadradito</a></b></td><td>Animaciones, emojis y dibujos por Bluetooth en el cuadrado LED MI Matrix Display.</td></tr>
+<tr><td><img src="https://raw.githubusercontent.com/matcarfer/biblioteca/main/docs/icons/InstantFTP.png" width="32" align="center" alt="">&nbsp; <b><a href="https://github.com/matcarfer/InstantFTP">InstantFTP</a></b></td><td>Servidor FTP portable de 56 KB para Windows. Código abierto.</td></tr>
+<tr><td><img src="https://raw.githubusercontent.com/matcarfer/biblioteca/main/docs/icons/tl-wr1043nd-v1.png" width="32" align="center" alt="">&nbsp; <b><a href="https://github.com/matcarfer/tl-wr1043nd-v1-openwrt-mod">TL-WR1043ND v1</a></b></td><td>OpenWrt mínimo que convierte este router en punto de acceso WiFi y switch. Código abierto.</td></tr>
+<tr><td><img src="https://raw.githubusercontent.com/matcarfer/biblioteca/main/docs/icons/YerbaLauncher.png" width="32" align="center" alt="">&nbsp; <b><a href="https://github.com/matcarfer/YerbaLauncher">YerbaLauncher</a></b></td><td>Launcher simple y liviano para celulares y tablets viejos.</td></tr>
+</table>
+
 ## 💼 Experiencia
 
 - **Desarrollador con IA**, proyectos propios · 2026 – actualidad
@@ -93,6 +105,14 @@ Before proposing a solution, I make sure I fully understand the need. Daily cont
 - [**Ratito**](https://github.com/matcarfer/Ratito): visual timer and routines for children with autism and ADHD.
 - [**AutoAlToque**](https://github.com/matcarfer/AutoAlToque): live engine data, alerts and fault codes over OBD2 Bluetooth.
 - [**RemoteMate**](https://github.com/matcarfer/RemoteMate) · [**PowerDeck**](https://github.com/matcarfer/PowerDeck): control and power/ADB tools for Android TV / Google TV devices.
+
+**More projects**
+- [**BTDongleLab**](https://github.com/matcarfer/BTDongleLab-Windows): analyzes Bluetooth dongles and cards on Windows: what they have and whether they overpromise.
+- [**CopiaTags**](https://github.com/matcarfer/CopiaTags): copies a song's metadata, cover and lyrics to its instrumental or vocal track. Open source.
+- [**Cuadradito**](https://github.com/matcarfer/Cuadradito): animations, emojis and drawings over Bluetooth on the MI Matrix Display LED square.
+- [**InstantFTP**](https://github.com/matcarfer/InstantFTP): portable 56 KB FTP server for Windows. Open source.
+- [**TL-WR1043ND v1**](https://github.com/matcarfer/tl-wr1043nd-v1-openwrt-mod): minimal OpenWrt that turns this router into a Wi-Fi access point and switch. Open source.
+- [**YerbaLauncher**](https://github.com/matcarfer/YerbaLauncher): simple, lightweight launcher for old phones and tablets.
 
 **Available for remote freelance projects:** AI process automation, custom apps, LLM integration, Linux/Windows infrastructure and networking.
 
