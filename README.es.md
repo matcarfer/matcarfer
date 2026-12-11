@@ -71,4 +71,3 @@ Antes de proponer una solución, busco comprender a fondo la necesidad. El conta
 Disponible para proyectos puntuales y remotos: automatización de procesos con IA, desarrollo de aplicaciones a medida, integración de LLMs, infraestructura Linux/Windows y redes.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Matías_Ferrero-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mat%C3%ADas-ferrero-9a334615/)
-[![Email](https://img.shields.io/badge/Email-[removed]-EA4335?logo=gmail&logoColor=white)](mailto:[removed])

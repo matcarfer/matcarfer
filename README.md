@@ -71,4 +71,3 @@ Before proposing a solution, I make sure I fully understand the need. Daily cont
 Available for remote and freelance projects: AI process automation, custom apps, LLM integration, Linux/Windows infrastructure and networking.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Matías_Ferrero-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mat%C3%ADas-ferrero-9a334615/)
-[![Email](https://img.shields.io/badge/Email-[removed]-EA4335?logo=gmail&logoColor=white)](mailto:[removed])
