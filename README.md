@@ -17,13 +17,13 @@ Before proposing a solution, I make sure I fully understand the need. Daily cont
 ## 🛠️ Featured projects
 
 <p align="center">
-  <a href="https://github.com/matcarfer/biblioteca/blob/main/README.en.md"><img src="https://raw.githubusercontent.com/matcarfer/biblioteca/main/docs/icons/biblioteca.png" width="120" alt="Software library"></a>
+  <a href="https://github.com/matcarfer/biblioteca"><img src="https://raw.githubusercontent.com/matcarfer/biblioteca/main/docs/icons/biblioteca.png" width="120" alt="Software library"></a>
 </p>
 
-<h2 align="center">📚 <a href="https://github.com/matcarfer/biblioteca/blob/main/README.en.md">Software library</a></h2>
+<h2 align="center">📚 <a href="https://github.com/matcarfer/biblioteca">Software library</a></h2>
 
 <p align="center"><b>My Android apps and utilities for Windows and Linux.</b><br>
-<a href="https://github.com/matcarfer/biblioteca/blob/main/README.en.md"><img src="https://img.shields.io/badge/Browse_the_library-2F80ED?style=for-the-badge" alt="Browse the library"></a></p>
+<a href="https://github.com/matcarfer/biblioteca"><img src="https://img.shields.io/badge/Browse_the_library-2F80ED?style=for-the-badge" alt="Browse the library"></a></p>
 
 <table>
 <tr><th width="34%">Project</th><th width="66%">What it solves</th></tr>
